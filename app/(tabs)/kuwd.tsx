@@ -17,7 +17,7 @@ setOz(result)
 
     return (
         <View style={styles.box}>
-            <Text style={styles.textTitle}>คำนวณพื้นที่สี่เหลี่ยม</Text>
+            <Text style={styles.textTitle}>คำนวณกรัมเป้นออนซ์</Text>
             {/*<Button title="ไปหน้า 2" />*/}
 
 <Text>กรัม คือ {gram} g.</Text>
