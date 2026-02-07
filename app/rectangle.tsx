@@ -40,8 +40,9 @@ setArea(result)
                 placeholder="กรอกความยาว"
                 placeholderTextColor="gray"
                 value={length.toString()}
-                onChange={(l) => setLength(Number(l))}
-            ></TextInput>
+                onChangeText={(l) => setLength(Number(l))}>
+
+                </TextInput>
 
 <Button title="คำนวณ" onPress={() => rectangle()}></Button>
         </View>

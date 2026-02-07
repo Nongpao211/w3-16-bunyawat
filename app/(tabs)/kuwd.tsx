@@ -35,12 +35,7 @@ setOz(result)
 
 
             </TextInput>
-            <TextInput style={styles.TextInput}
-                placeholder="ออนซ์"
-                placeholderTextColor="gray"
-                value={oz.toString()}
-                onChange={(oz) => setOz(Number(oz))}
-            ></TextInput>
+      
 
 <Button title="คำนวณ" onPress={() => rectangle()}></Button>
         </View>

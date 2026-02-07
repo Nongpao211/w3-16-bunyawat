@@ -9,9 +9,9 @@ const router = useRouter()
 return(
 <View style={styles.box}>
     <Text style={styles.textTitle}>HOME</Text>
-    <Button title="ไปหน้า 2" onPress={()=> router.navigate('/rectangle')} />
+    <Button title="คำนวนพื้นที่สี่เหลียม" onPress={()=> router.navigate('/rectangle')} />
 
-        <Button title="ไปหน้า 3" onPress={()=> router.navigate('/kuwd')} />
+        <Button title="คำนวณกรัมเป็นออนซ์" onPress={()=> router.navigate('/kuwd')} />
     </View>
 
   )
